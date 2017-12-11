@@ -1,4 +1,4 @@
-## Prerequisites
+# Prerequisites
   ### A) Domain Name
   During installation, you'll be asked to point a wildcard DNS entry to your Captain IP Address. If you need help with domain name, see Domain and DNS. This will cost you as low as $2 a year.
 
