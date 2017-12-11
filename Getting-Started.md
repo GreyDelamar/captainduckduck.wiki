@@ -12,6 +12,6 @@
 
 # Step 1: Captain Installation
   Just run the following line, sit back and enjoy!
-  `mkdir /captain && docker run -v /var/run/docker.sock:/var/run/docker.sock dockersaturn/captainduckduck`
+    `mkdir /captain && docker run -v /var/run/docker.sock:/var/run/docker.sock dockersaturn/captainduckduck`
   You will see a bunch of outputs on your screen. Once the Captain is initialized, you can visit http://[IP_OF_YOUR_SERVER]:3000 in your browser and login to Captain using the default password captain42. You can change your password later.
 
