@@ -11,3 +11,6 @@
   **This process takes minutes, sometimes hours to take into effect.**
 
   To confirm, you can use a DNS lookup tool, like: https://mxtoolbox.com/DNSLookup.aspx Enter some-random-word.something.mydomain.com and check to see if the IP is correct.
+
+### Connect Custom Domains to Apps:
+  Let's say, your `pizza.something.yourdomain.com` is very popular and you want to take the next step and make it available on `www.pizza.com`. First you buy the domain! Next, similar to Captain setup, you go to your DNS settings and point `www` host to your Captain IP address. Alternatively, you can point `*` to Captain IP address. After doing this, go to Apps section, and enter `www.pizza.com` as custom domain and click on connect! Done!
