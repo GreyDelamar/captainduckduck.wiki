@@ -51,7 +51,7 @@
 
 You can visit Captain in the browser and set custom parameters for your app such as environment variables, and do much more! For more details regarding deployment, please see CLI docs. For details on `captain-definition` file, see Captain Definition File.
 
-# Step 4: Run the App
+# Step 6: Run the App
 At this point you are logged into your server and you can run:
 
-docker run -v /var/run/docker.sock:/var/run/docker.sock dockersaturn/captainduckduck
+`docker run -v /var/run/docker.sock:/var/run/docker.sock dockersaturn/captainduckduck`
