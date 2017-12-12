@@ -50,3 +50,8 @@
 **Note:** that when you run `captainduckduck deploy`, the current git commit will be sent over to your server. **IMPORATANT:** uncommited files and files in gitignore WILL NOT get pushed to the server.
 
 You can visit Captain in the browser and set custom parameters for your app such as environment variables, and do much more! For more details regarding deployment, please see CLI docs. For details on `captain-definition` file, see Captain Definition File.
+
+# Step 4: Run the App
+At this point you are logged into your server and you can run:
+
+docker run -v /var/run/docker.sock:/var/run/docker.sock dockersaturn/captainduckduck
