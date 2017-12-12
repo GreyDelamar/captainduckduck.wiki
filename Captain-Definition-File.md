@@ -9,7 +9,7 @@
 }
 ```
 
-`schemaVersion` is always 1 and `templateId` is the piece which defines the what sort of base you need in order to run your app. It is in LANGUAGE/VERSION format. LANGUAGE can be one of these: `node`, `php`, `python`. See supported versions.
+`schemaVersion` is always 1 and `templateId` is the piece which defines the what sort of base you need in order to run your app. It is in LANGUAGE/VERSION format. LANGUAGE can be one of these: `node`, `php`, `python`. See [supported versions](https://github.com/GreyDelamar/captainduckduck/wiki/_new#supported-version-tags-for-built-in-languages).
 
   **Note:** that although the current version of **CaptainDuckDuck** comes with 3 most popular web app languages: **Node.JS**, **PHP** and **Python** (Django). It gives you the advanced option of defining your own Dockerfile. For example, the two captain-definition files below generate the exact same result.
 
