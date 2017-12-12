@@ -1,6 +1,6 @@
 # Prerequisites
   ### A) Domain Name
-  During installation, you'll be asked to point a wildcard DNS entry to your Captain IP Address. If you need help with domain name, see Domain and DNS. This will cost you as low as $2 a year.
+  During installation, you'll be asked to point a wildcard DNS entry to your Captain IP Address. If you need help with domain name, see [Domain & DNS](https://github.com/GreyDelamar/captainduckduck/wiki/_new#setup-domain-and-dns). This will cost you as low as $2 a year.
 
   ### B) Server with a Public IP
   Captain has to be installed on a machine with a public IP address. If you need help with Public IP, see Server & Public IP address. This will cost you as low as $5 a month. If you use the DigitalOcean referral code, you'll get $10 credit - two months worth of free server: https://m.do.co/c/6410aa23d3f3
